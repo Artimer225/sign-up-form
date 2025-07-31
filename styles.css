@@ -24,17 +24,26 @@ body {
     background: url('./images/background.jpg');
     background-size: cover;
     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     height: 100%;
     width: 30%;
-
 }
 
-.sidebar p {
+.sidebar .credit {
     display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    margin: 0;
-    color: white;
+}
+
+.sidebar .credit p {
+    align-self: flex-end;
+    margin: auto;
+    color: snow;
+    font-size: large;
+    padding: 10px;
+}
+
+.sidebar .credit p a:link {
+    color: snow;
 }
 
 .main {
