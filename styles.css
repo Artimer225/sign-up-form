@@ -75,24 +75,20 @@ body {
 
 .header {
     display: flex;
-    justify-content: center;
-    height: 300px;
+    justify-content: space-around;
     flex-direction: column;
-    margin: 250px auto 0 100px;
-    gap: 50px;
+    margin: auto 50px;
+    /*padding-top: 230px;*/
+    /*gap: 50px;*/
 }
 
 .header p {
     font-size: 3em;
     max-width: 50ch;
-    text-align-last: left;
     white-space: pre-line;
-    padding-bottom: 50px;
-    text-align: start;
-    margin: 0;
 }
 
-.header p:last-child {
-    display: block;
-    margin-bottom: 50px;
+.header p:first-child {
+    padding-top: 130px;
+    margin-bottom: 0;
 }
