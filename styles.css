@@ -7,11 +7,25 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/Roboto-Regular.woff2') format('woff2'),
+        url('fonts/Roboto-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+:root {
+    --custom-margin: 0 50px;
+}
+
 html,
 body {
     height: 100%;
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Roboto, Arial, sans-serif;
 }
 
 .container {
@@ -51,6 +65,7 @@ body {
     display: flex;
     flex-direction: column;
     width: 70%;
+    height: 100%;
     background: #FFFAFA;
 }
 
@@ -60,7 +75,7 @@ body {
     justify-content: center;
     background: rgba(0, 0, 0, 0.3);
     height: 200px;
-    margin: 350px auto;
+    margin: 240px auto;
     width: 100%;
 }
 
@@ -78,13 +93,11 @@ body {
     display: flex;
     justify-content: space-around;
     flex-direction: column;
-    margin: auto 50px;
-    /*padding-top: 230px;*/
-    /*gap: 50px;*/
+    margin: var(--custom-margin);
 }
 
 .header p {
-    font-size: 3em;
+    font-size: 2.5em;
     max-width: 50ch;
     white-space: pre-line;
 }
@@ -141,4 +154,50 @@ body {
 .row .column label {
     letter-spacing: 2px;
     font-weight: lighter;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: var(--custom-margin);
+}
+
+.footer button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #596D48;
+    height: 50px;
+    width: 250px;
+    margin-top: 50px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    outline: none;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+}
+
+.footer button:hover {
+    background: #728C5C;
+}
+
+.footer button:active {
+    background: #8A8C5C;
+}
+
+.footer p {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: large;
+    gap: 5px;
+}
+
+.footer a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #596D48;
 }
